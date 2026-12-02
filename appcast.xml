@@ -12,7 +12,7 @@
       <sparkle:shortVersionString>0.2.15</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <link>https://github.com/Big-Time-Data/big-timer-releases/releases/tag/v0.2.15</link>
-      <description>&lt;h3&gt;Big-Timer 0.2.15&lt;/h3&gt;&lt;p&gt;See the release page for details.&lt;/p&gt;</description>
+      <description>&lt;h3&gt;Big-Timer 0.2.15&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;b&gt;Archive and restore&lt;/b&gt; clients and projects in Clients &amp;amp; Projects. Press &lt;code&gt;Cmd-Z&lt;/code&gt; within 7 seconds to undo.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Find archived clients&lt;/b&gt; in Context. Use the "Include archived clients" chip to add them to lists and search.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Find idle clients&lt;/b&gt; with the "No time in 90 days" chip. Then archive them in one step.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Context routes skip archived clients&lt;/b&gt;, so Slack, Granola, and the curator stop adding to their books.&lt;/li&gt;&lt;li&gt;&lt;b&gt;CLI:&lt;/b&gt; &lt;code&gt;context book list&lt;/code&gt; shows an ARCHIVED column. &lt;code&gt;context search&lt;/code&gt; takes &lt;code&gt;--archived-clients&lt;/code&gt;.&lt;/li&gt;&lt;/ul&gt;</description>
       <enclosure url="https://github.com/Big-Time-Data/big-timer-releases/releases/download/v0.2.15/BigTimer-0.2.15.zip" sparkle:edSignature="lijARwyldZP95kOVCZXjJ5Hc8hNaSpaZcL+KaPSTrdybyL/TINDkacPxpIQlY5XMgOtSlkwNel+wp4piwZBYAg==" length="14492356" type="application/octet-stream" />
     </item>
     <item>
