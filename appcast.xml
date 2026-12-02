@@ -6,6 +6,16 @@
     <description>Big-Timer release feed</description>
     <language>en</language>
     <item>
+      <title>0.2.15</title>
+      <pubDate>Wed, 02 Dec 2026 21:35:05 +0000</pubDate>
+      <sparkle:version>231</sparkle:version>
+      <sparkle:shortVersionString>0.2.15</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/Big-Time-Data/big-timer-releases/releases/tag/v0.2.15</link>
+      <description>&lt;h3&gt;Big-Timer 0.2.15&lt;/h3&gt;&lt;p&gt;See the release page for details.&lt;/p&gt;</description>
+      <enclosure url="https://github.com/Big-Time-Data/big-timer-releases/releases/download/v0.2.15/BigTimer-0.2.15.zip" sparkle:edSignature="lijARwyldZP95kOVCZXjJ5Hc8hNaSpaZcL+KaPSTrdybyL/TINDkacPxpIQlY5XMgOtSlkwNel+wp4piwZBYAg==" length="14492356" type="application/octet-stream" />
+    </item>
+    <item>
       <title>0.2.14</title>
       <pubDate>Wed, 02 Dec 2026 00:56:46 +0000</pubDate>
       <sparkle:version>225</sparkle:version>
@@ -94,16 +104,6 @@
       <link>https://github.com/Big-Time-Data/big-timer-releases/releases/tag/v0.2.6</link>
       <description>&lt;h3&gt;Big-Timer 0.2.6&lt;/h3&gt;&lt;p&gt;See the release page for details.&lt;/p&gt;</description>
       <enclosure url="https://github.com/Big-Time-Data/big-timer-releases/releases/download/v0.2.6/BigTimer-0.2.6.zip" sparkle:edSignature="MQX9J9xzDlP8cNhgoca5uWtpRz2fgTNU3sxrm8Vus5DDTXl3OtereXOBmiq2vBQLckOUDS2uupa/ytG38IXzBA==" length="9479660" type="application/octet-stream" />
-    </item>
-    <item>
-      <title>0.2.5</title>
-      <pubDate>Thu, 19 Nov 2026 21:55:08 +0000</pubDate>
-      <sparkle:version>150</sparkle:version>
-      <sparkle:shortVersionString>0.2.5</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <link>https://github.com/Big-Time-Data/big-timer-releases/releases/tag/v0.2.5</link>
-      <description>&lt;h3&gt;Big-Timer 0.2.5&lt;/h3&gt;&lt;p&gt;See the release page for details.&lt;/p&gt;</description>
-      <enclosure url="https://github.com/Big-Time-Data/big-timer-releases/releases/download/v0.2.5/BigTimer-0.2.5.zip" sparkle:edSignature="WvOET+rHifWDZ88fu467AIMZPbD/XA5elV+1Ht6/3WXOAGL8WJ2/Xj/f9P7q9hjqWFUU6vZ17fupAZs2lJIoDg==" length="9400884" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
