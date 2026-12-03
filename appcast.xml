@@ -6,6 +6,16 @@
     <description>Big-Timer release feed</description>
     <language>en</language>
     <item>
+      <title>0.2.17</title>
+      <pubDate>Thu, 03 Dec 2026 16:42:10 +0000</pubDate>
+      <sparkle:version>274</sparkle:version>
+      <sparkle:shortVersionString>0.2.17</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/Big-Time-Data/big-timer-releases/releases/tag/v0.2.17</link>
+      <description>&lt;h3&gt;Big-Timer 0.2.17&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;b&gt;Unaccept in Review:&lt;/b&gt; an accepted entry can be unaccepted again. A synced copy is deleted in Toggl.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Toggl mirror:&lt;/b&gt; the server is the time source when the mirror is on. The Toggl sync stops.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Google sign-in:&lt;/b&gt; the web app supports Google sign-in. Set the rules with &lt;code&gt;admin signin&lt;/code&gt;.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Assistant:&lt;/b&gt; new chat API, streamed answers and the CLI commands &lt;code&gt;assistant ask&lt;/code&gt; and &lt;code&gt;assistant chats&lt;/code&gt;.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fix:&lt;/b&gt; the Toggl mirror ignores the queued entry count when it starts.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/Big-Time-Data/big-timer-releases/releases/download/v0.2.17/BigTimer-0.2.17.zip" sparkle:edSignature="UXhzkkwE2Qt/fMiAvM8fVysgo5ejwKBw7v7fiz7aO/tJgNDWdJ3g/2bKGRhHRKPuFTbhiK8YA5Fzt8riMhOLDA==" length="14614968" type="application/octet-stream" />
+    </item>
+    <item>
       <title>0.2.16</title>
       <pubDate>Wed, 02 Dec 2026 23:45:05 +0000</pubDate>
       <sparkle:version>235</sparkle:version>
@@ -94,16 +104,6 @@
       <link>https://github.com/Big-Time-Data/big-timer-releases/releases/tag/v0.2.8</link>
       <description>&lt;h3&gt;Big-Timer 0.2.8&lt;/h3&gt;&lt;p&gt;See the release page for details.&lt;/p&gt;</description>
       <enclosure url="https://github.com/Big-Time-Data/big-timer-releases/releases/download/v0.2.8/BigTimer-0.2.8.zip" sparkle:edSignature="NmBNkuKS3M4/8ksJ0Po35EIHQkPhJ/S2P7WU4rWyqRltCkM49ftS9yxXNVO2EmRz1IDhq1ZMvjOluXBf3wjuDA==" length="9890094" type="application/octet-stream" />
-    </item>
-    <item>
-      <title>0.2.7</title>
-      <pubDate>Fri, 20 Nov 2026 13:36:39 +0000</pubDate>
-      <sparkle:version>153</sparkle:version>
-      <sparkle:shortVersionString>0.2.7</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <link>https://github.com/Big-Time-Data/big-timer-releases/releases/tag/v0.2.7</link>
-      <description>&lt;h3&gt;Big-Timer 0.2.7&lt;/h3&gt;&lt;p&gt;See the release page for details.&lt;/p&gt;</description>
-      <enclosure url="https://github.com/Big-Time-Data/big-timer-releases/releases/download/v0.2.7/BigTimer-0.2.7.zip" sparkle:edSignature="5HBwGukKfsP6Pa6LIGDzqvtQ6FhVe3DEpEzmDEfGivHXxovyMuUAMjqq4RS2q6F5tn8rTZ9YUA3A7BWBniZXBQ==" length="9567788" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
