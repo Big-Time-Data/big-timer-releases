@@ -6,6 +6,16 @@
     <description>Big-Timer release feed</description>
     <language>en</language>
     <item>
+      <title>0.2.18</title>
+      <pubDate>Fri, 04 Dec 2026 11:11:08 +0000</pubDate>
+      <sparkle:version>357</sparkle:version>
+      <sparkle:shortVersionString>0.2.18</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/Big-Time-Data/big-timer-releases/releases/tag/v0.2.18</link>
+      <description>&lt;h3&gt;Big-Timer 0.2.18&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;b&gt;Backfill:&lt;/b&gt; Your context books read 90 days of client history. Pause, resume, or cancel it in the Sources panel.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Policy:&lt;/b&gt; Choose how context proposals apply in Integrations. Revert an applied proposal in the Activity view.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Sources:&lt;/b&gt; Link GitHub repos, Slack channels, and Granola folders to a client. The setup card asks you for links.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Duplicate:&lt;/b&gt; Right-click an entry and choose Duplicate, or hold Option and drag it.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Reconnect:&lt;/b&gt; Slack reconnects an ended session on its own.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/Big-Time-Data/big-timer-releases/releases/download/v0.2.18/BigTimer-0.2.18.zip" sparkle:edSignature="VBYNyjOehGQFQa3mG/pBXTZpR8Hy/md0pqIb98FIbdVwP0JYDEOr7+MFkdLVuwm4+9xyxj+rG4i3UYTYOb4bDQ==" length="15572491" type="application/octet-stream" />
+    </item>
+    <item>
       <title>0.2.17</title>
       <pubDate>Thu, 03 Dec 2026 16:42:10 +0000</pubDate>
       <sparkle:version>274</sparkle:version>
@@ -94,16 +104,6 @@
       <link>https://github.com/Big-Time-Data/big-timer-releases/releases/tag/v0.2.9</link>
       <description>&lt;h3&gt;Big-Timer 0.2.9&lt;/h3&gt;&lt;p&gt;See the release page for details.&lt;/p&gt;</description>
       <enclosure url="https://github.com/Big-Time-Data/big-timer-releases/releases/download/v0.2.9/BigTimer-0.2.9.zip" sparkle:edSignature="LTsO5XZ35l0cz/yUUV0oxFco9wROlZvJOi+nnx9B1QAQyRr7wQVRTo3sd6o03cOsv8nelDad6cNTe6lpN2hQDg==" length="10015483" type="application/octet-stream" />
-    </item>
-    <item>
-      <title>0.2.8</title>
-      <pubDate>Sat, 21 Nov 2026 14:16:45 +0000</pubDate>
-      <sparkle:version>155</sparkle:version>
-      <sparkle:shortVersionString>0.2.8</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <link>https://github.com/Big-Time-Data/big-timer-releases/releases/tag/v0.2.8</link>
-      <description>&lt;h3&gt;Big-Timer 0.2.8&lt;/h3&gt;&lt;p&gt;See the release page for details.&lt;/p&gt;</description>
-      <enclosure url="https://github.com/Big-Time-Data/big-timer-releases/releases/download/v0.2.8/BigTimer-0.2.8.zip" sparkle:edSignature="NmBNkuKS3M4/8ksJ0Po35EIHQkPhJ/S2P7WU4rWyqRltCkM49ftS9yxXNVO2EmRz1IDhq1ZMvjOluXBf3wjuDA==" length="9890094" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
