@@ -6,6 +6,16 @@
     <description>Big-Timer release feed</description>
     <language>en</language>
     <item>
+      <title>0.2.19</title>
+      <pubDate>Fri, 04 Dec 2026 14:58:57 +0000</pubDate>
+      <sparkle:version>364</sparkle:version>
+      <sparkle:shortVersionString>0.2.19</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/Big-Time-Data/big-timer-releases/releases/tag/v0.2.19</link>
+      <description>&lt;h3&gt;Big-Timer 0.2.19&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;b&gt;Page switch:&lt;/b&gt; The book pane shows a small spinner while a new page loads.&lt;/li&gt;&lt;li&gt;&lt;b&gt;History:&lt;/b&gt; The history sheet shows a spinner until the edits load.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Restore:&lt;/b&gt; The Restore button shows a spinner while it restores.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Search:&lt;/b&gt; The search dropdown shows "Searching" while the first results load.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/Big-Time-Data/big-timer-releases/releases/download/v0.2.19/BigTimer-0.2.19.zip" sparkle:edSignature="bf8/CbxU7l/0kcI5Qv67nUfXp3CPiCA2uCSmyIkBIWhfv4qQVSk4B/dlHZkIpNGaIml8FhBNdr2OchvJrby0Cw==" length="15575276" type="application/octet-stream" />
+    </item>
+    <item>
       <title>0.2.18</title>
       <pubDate>Fri, 04 Dec 2026 11:11:08 +0000</pubDate>
       <sparkle:version>357</sparkle:version>
@@ -94,16 +104,6 @@
       <link>https://github.com/Big-Time-Data/big-timer-releases/releases/tag/v0.2.10</link>
       <description>&lt;h3&gt;Big-Timer 0.2.10&lt;/h3&gt;&lt;p&gt;See the release page for details.&lt;/p&gt;</description>
       <enclosure url="https://github.com/Big-Time-Data/big-timer-releases/releases/download/v0.2.10/BigTimer-0.2.10.zip" sparkle:edSignature="40+7olrgxqYcHaePq6u4db/kRs/JFydlaCXh2fDuvKbhe+/NefXUDapmrPbmUkW5lA9NMUtLdheNfbdDbKmSCw==" length="10279281" type="application/octet-stream" />
-    </item>
-    <item>
-      <title>0.2.9</title>
-      <pubDate>Mon, 30 Nov 2026 19:16:51 +0000</pubDate>
-      <sparkle:version>160</sparkle:version>
-      <sparkle:shortVersionString>0.2.9</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <link>https://github.com/Big-Time-Data/big-timer-releases/releases/tag/v0.2.9</link>
-      <description>&lt;h3&gt;Big-Timer 0.2.9&lt;/h3&gt;&lt;p&gt;See the release page for details.&lt;/p&gt;</description>
-      <enclosure url="https://github.com/Big-Time-Data/big-timer-releases/releases/download/v0.2.9/BigTimer-0.2.9.zip" sparkle:edSignature="LTsO5XZ35l0cz/yUUV0oxFco9wROlZvJOi+nnx9B1QAQyRr7wQVRTo3sd6o03cOsv8nelDad6cNTe6lpN2hQDg==" length="10015483" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
