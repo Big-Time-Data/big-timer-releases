@@ -6,6 +6,16 @@
     <description>Big-Timer release feed</description>
     <language>en</language>
     <item>
+      <title>0.2.20</title>
+      <pubDate>Wed, 09 Dec 2026 17:16:58 +0000</pubDate>
+      <sparkle:version>383</sparkle:version>
+      <sparkle:shortVersionString>0.2.20</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/Big-Time-Data/big-timer-releases/releases/tag/v0.2.20</link>
+      <description>&lt;h3&gt;Big-Timer 0.2.20&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;b&gt;Updates now install on their own.&lt;/b&gt; Turn on the Settings switch. BigTimer restarts only when your Mac is idle.&lt;/li&gt;&lt;li&gt;&lt;b&gt;The server curates the context books.&lt;/b&gt; Apps older than this release must update. Otherwise they get 426 &lt;code&gt;curator_moved&lt;/code&gt;.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Dismissed meeting items stay dismissed.&lt;/b&gt; A Granola update no longer brings them back.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Web issue filters and counts are new.&lt;/b&gt; The CLI gets matching flags and the &lt;code&gt;issue counts&lt;/code&gt; command.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/Big-Time-Data/big-timer-releases/releases/download/v0.2.20/BigTimer-0.2.20.zip" sparkle:edSignature="jOI8uCq0JLap52Ktw+Q337qS5ovrlTBWLDHgCW8eiu7JV3MR8YkudZigRZu9MSqralpUy9+BUqVTT4chOiPuAA==" length="15602603" type="application/octet-stream" />
+    </item>
+    <item>
       <title>0.2.19</title>
       <pubDate>Fri, 04 Dec 2026 14:58:57 +0000</pubDate>
       <sparkle:version>364</sparkle:version>
@@ -94,16 +104,6 @@
       <link>https://github.com/Big-Time-Data/big-timer-releases/releases/tag/v0.2.11</link>
       <description>&lt;h3&gt;Big-Timer 0.2.11&lt;/h3&gt;&lt;p&gt;See the release page for details.&lt;/p&gt;</description>
       <enclosure url="https://github.com/Big-Time-Data/big-timer-releases/releases/download/v0.2.11/BigTimer-0.2.11.zip" sparkle:edSignature="0cRwZ93C2l7hAYeuD9u7EjnM/MwoG2Q3tuqurmy0zz6kmwsUzURhwa3F6dHufVI2qsShAjii+UEhRSuH0svtAQ==" length="11262264" type="application/octet-stream" />
-    </item>
-    <item>
-      <title>0.2.10</title>
-      <pubDate>Tue, 01 Dec 2026 02:08:26 +0000</pubDate>
-      <sparkle:version>167</sparkle:version>
-      <sparkle:shortVersionString>0.2.10</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <link>https://github.com/Big-Time-Data/big-timer-releases/releases/tag/v0.2.10</link>
-      <description>&lt;h3&gt;Big-Timer 0.2.10&lt;/h3&gt;&lt;p&gt;See the release page for details.&lt;/p&gt;</description>
-      <enclosure url="https://github.com/Big-Time-Data/big-timer-releases/releases/download/v0.2.10/BigTimer-0.2.10.zip" sparkle:edSignature="40+7olrgxqYcHaePq6u4db/kRs/JFydlaCXh2fDuvKbhe+/NefXUDapmrPbmUkW5lA9NMUtLdheNfbdDbKmSCw==" length="10279281" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
