@@ -6,6 +6,16 @@
     <description>Big-Timer release feed</description>
     <language>en</language>
     <item>
+      <title>0.2.24</title>
+      <pubDate>Thu, 10 Dec 2026 14:30:29 +0000</pubDate>
+      <sparkle:version>411</sparkle:version>
+      <sparkle:shortVersionString>0.2.24</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/Big-Time-Data/big-timer-releases/releases/tag/v0.2.24</link>
+      <description>&lt;h3&gt;Big-Timer 0.2.24&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;b&gt;Update restart fixed:&lt;/b&gt; Big-Timer no longer waits for idle time across the whole Mac. It counts 2 minutes without use of Big-Timer.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Book rebuild on the Mac:&lt;/b&gt; The Context tab shows a banner while a rebuild runs.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Skeleton approval:&lt;/b&gt; Members and admins can accept the skeleton once or ask for a new one with a note.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Start a rebuild:&lt;/b&gt; Use Rebuild book in the book menu. Swap and discard stay in the web app.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/Big-Time-Data/big-timer-releases/releases/download/v0.2.24/BigTimer-0.2.24.zip" sparkle:edSignature="1JXDbry2zu7kiBTnclw7m6UxGkTVkXkYpU7elVRPaCQ7FhRpYlGpetR34t+fdZ+/EJSnJuBFF0CssuT5SKZEAQ==" length="15982998" type="application/octet-stream" />
+    </item>
+    <item>
       <title>0.2.23</title>
       <pubDate>Thu, 10 Dec 2026 13:12:39 +0000</pubDate>
       <sparkle:version>406</sparkle:version>
@@ -94,16 +104,6 @@
       <link>https://github.com/Big-Time-Data/big-timer-releases/releases/tag/v0.2.15</link>
       <description>&lt;h3&gt;Big-Timer 0.2.15&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;b&gt;Archive and restore&lt;/b&gt; clients and projects in Clients &amp;amp; Projects. Press &lt;code&gt;Cmd-Z&lt;/code&gt; within 7 seconds to undo.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Find archived clients&lt;/b&gt; in Context. Use the "Include archived clients" chip to add them to lists and search.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Find idle clients&lt;/b&gt; with the "No time in 90 days" chip. Then archive them in one step.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Context routes skip archived clients&lt;/b&gt;, so Slack, Granola, and the curator stop adding to their books.&lt;/li&gt;&lt;li&gt;&lt;b&gt;CLI:&lt;/b&gt; &lt;code&gt;context book list&lt;/code&gt; shows an ARCHIVED column. &lt;code&gt;context search&lt;/code&gt; takes &lt;code&gt;--archived-clients&lt;/code&gt;.&lt;/li&gt;&lt;/ul&gt;</description>
       <enclosure url="https://github.com/Big-Time-Data/big-timer-releases/releases/download/v0.2.15/BigTimer-0.2.15.zip" sparkle:edSignature="lijARwyldZP95kOVCZXjJ5Hc8hNaSpaZcL+KaPSTrdybyL/TINDkacPxpIQlY5XMgOtSlkwNel+wp4piwZBYAg==" length="14492356" type="application/octet-stream" />
-    </item>
-    <item>
-      <title>0.2.14</title>
-      <pubDate>Wed, 02 Dec 2026 00:56:46 +0000</pubDate>
-      <sparkle:version>225</sparkle:version>
-      <sparkle:shortVersionString>0.2.14</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <link>https://github.com/Big-Time-Data/big-timer-releases/releases/tag/v0.2.14</link>
-      <description>&lt;h3&gt;Big-Timer 0.2.14&lt;/h3&gt;&lt;p&gt;See the release page for details.&lt;/p&gt;</description>
-      <enclosure url="https://github.com/Big-Time-Data/big-timer-releases/releases/download/v0.2.14/BigTimer-0.2.14.zip" sparkle:edSignature="ak7oCoBgRQdsRgIgDYUZ6nL3kKfjBWcYkiudCpTqfvGM/8/1sn6kLEoAEfUkiwZ8XBimOjCINKcpR879YWNqAA==" length="14339665" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
