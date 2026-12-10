@@ -6,6 +6,16 @@
     <description>Big-Timer release feed</description>
     <language>en</language>
     <item>
+      <title>0.2.23</title>
+      <pubDate>Thu, 10 Dec 2026 13:12:39 +0000</pubDate>
+      <sparkle:version>406</sparkle:version>
+      <sparkle:shortVersionString>0.2.23</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/Big-Time-Data/big-timer-releases/releases/tag/v0.2.23</link>
+      <description>&lt;h3&gt;Big-Timer 0.2.23&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;b&gt;Context books now have four parts:&lt;/b&gt; Brief, Projects, Reference, and Journal. The book opens at the Brief.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Daily epic pass&lt;/b&gt; groups loose issues into epics. Its changes go to Review.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Rebuild&lt;/b&gt; a client book into a draft, one month at a time, with &lt;code&gt;context rebuild&lt;/code&gt;.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Issues&lt;/b&gt; opens on Assigned to me on a team. Suggestions have their own pane.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Weekly brief and journal entries&lt;/b&gt; are written for each full week.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/Big-Time-Data/big-timer-releases/releases/download/v0.2.23/BigTimer-0.2.23.zip" sparkle:edSignature="Ps6ZUoAKh7u+yojO02R+ZDShXcU5IH7rfRt4/ZVrGn4ajYpkm8y0854Ntq6Ejvu8QWuyaTJ2qKyXAWfFCZCyCQ==" length="15827758" type="application/octet-stream" />
+    </item>
+    <item>
       <title>0.2.22</title>
       <pubDate>Wed, 09 Dec 2026 22:13:24 +0000</pubDate>
       <sparkle:version>387</sparkle:version>
@@ -94,16 +104,6 @@
       <link>https://github.com/Big-Time-Data/big-timer-releases/releases/tag/v0.2.14</link>
       <description>&lt;h3&gt;Big-Timer 0.2.14&lt;/h3&gt;&lt;p&gt;See the release page for details.&lt;/p&gt;</description>
       <enclosure url="https://github.com/Big-Time-Data/big-timer-releases/releases/download/v0.2.14/BigTimer-0.2.14.zip" sparkle:edSignature="ak7oCoBgRQdsRgIgDYUZ6nL3kKfjBWcYkiudCpTqfvGM/8/1sn6kLEoAEfUkiwZ8XBimOjCINKcpR879YWNqAA==" length="14339665" type="application/octet-stream" />
-    </item>
-    <item>
-      <title>0.2.13</title>
-      <pubDate>Tue, 01 Dec 2026 22:00:37 +0000</pubDate>
-      <sparkle:version>221</sparkle:version>
-      <sparkle:shortVersionString>0.2.13</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <link>https://github.com/Big-Time-Data/big-timer-releases/releases/tag/v0.2.13</link>
-      <description>&lt;h3&gt;Big-Timer 0.2.13&lt;/h3&gt;&lt;p&gt;See the release page for details.&lt;/p&gt;</description>
-      <enclosure url="https://github.com/Big-Time-Data/big-timer-releases/releases/download/v0.2.13/BigTimer-0.2.13.zip" sparkle:edSignature="umzdxxqjSR2CmvkM8OISkHnzZ/nIo7E0ZlH1E5pGVY507hhDqZDGHWlX5LU/jssDOMUqH3WeW8QR4QuBO8IfBA==" length="14339520" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
