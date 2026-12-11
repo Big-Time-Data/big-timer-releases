@@ -6,6 +6,16 @@
     <description>Big-Timer release feed</description>
     <language>en</language>
     <item>
+      <title>0.2.25</title>
+      <pubDate>Fri, 11 Dec 2026 08:42:21 +0000</pubDate>
+      <sparkle:version>456</sparkle:version>
+      <sparkle:shortVersionString>0.2.25</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/Big-Time-Data/big-timer-releases/releases/tag/v0.2.25</link>
+      <description>&lt;h3&gt;Big-Timer 0.2.25&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;b&gt;Team AI is now the only AI source.&lt;/b&gt; Your personal Anthropic key is removed. Admins edit the AI actions in Settings &amp;gt; AI.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Meeting reviews from the server&lt;/b&gt; now appear in Context &amp;gt; Meetings. Accept or reject each proposal.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Notices can go to more places.&lt;/b&gt; Choose the bell, Mac banner, browser, or Slack DM for each kind in Settings &amp;gt; Notifications.&lt;/li&gt;&lt;li&gt;&lt;b&gt;AI proposals can be applied without review.&lt;/b&gt; Undo them from the meeting review, the activity, or the banner.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Webhooks card in Integrations&lt;/b&gt; shows team and own webhooks, with deliveries from the last &lt;code&gt;24h&lt;/code&gt;.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/Big-Time-Data/big-timer-releases/releases/download/v0.2.25/BigTimer-0.2.25.zip" sparkle:edSignature="crWEGauQoKwZbcsQ/xDF0+K/icMEGdD0s5tb38aVJMiijVZ3mVBbLLX3nxjKHLviebDZRrnMHhQ7Hve8+LuQAQ==" length="16235945" type="application/octet-stream" />
+    </item>
+    <item>
       <title>0.2.24</title>
       <pubDate>Thu, 10 Dec 2026 14:30:29 +0000</pubDate>
       <sparkle:version>411</sparkle:version>
@@ -94,16 +104,6 @@
       <link>https://github.com/Big-Time-Data/big-timer-releases/releases/tag/v0.2.16</link>
       <description>&lt;h3&gt;Big-Timer 0.2.16&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;b&gt;Fixed a freeze in Clients &amp;amp; Projects.&lt;/b&gt; The app no longer uses 100% CPU. (#24)&lt;/li&gt;&lt;li&gt;&lt;b&gt;Added project budgets.&lt;/b&gt; Alerts fire at 75, 90, and 100 percent by default. Use &lt;code&gt;/bt budget&lt;/code&gt; to set them. (#22)&lt;/li&gt;&lt;li&gt;&lt;b&gt;Archive changes now reach the server&lt;/b&gt; while Toggl owns the time. (#23)&lt;/li&gt;&lt;li&gt;&lt;b&gt;The update dialog now shows release notes&lt;/b&gt; instead of a fixed message.&lt;/li&gt;&lt;/ul&gt;</description>
       <enclosure url="https://github.com/Big-Time-Data/big-timer-releases/releases/download/v0.2.16/BigTimer-0.2.16.zip" sparkle:edSignature="1W8IbxcklERUOaRCrpTJZejRmweSMLfo/td4cVCfhz0kxSjvRZFW8TWbAgsJbzGSGnRdY5DsaBIHxflbjbRaBw==" length="14592691" type="application/octet-stream" />
-    </item>
-    <item>
-      <title>0.2.15</title>
-      <pubDate>Wed, 02 Dec 2026 21:35:05 +0000</pubDate>
-      <sparkle:version>231</sparkle:version>
-      <sparkle:shortVersionString>0.2.15</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <link>https://github.com/Big-Time-Data/big-timer-releases/releases/tag/v0.2.15</link>
-      <description>&lt;h3&gt;Big-Timer 0.2.15&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;b&gt;Archive and restore&lt;/b&gt; clients and projects in Clients &amp;amp; Projects. Press &lt;code&gt;Cmd-Z&lt;/code&gt; within 7 seconds to undo.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Find archived clients&lt;/b&gt; in Context. Use the "Include archived clients" chip to add them to lists and search.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Find idle clients&lt;/b&gt; with the "No time in 90 days" chip. Then archive them in one step.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Context routes skip archived clients&lt;/b&gt;, so Slack, Granola, and the curator stop adding to their books.&lt;/li&gt;&lt;li&gt;&lt;b&gt;CLI:&lt;/b&gt; &lt;code&gt;context book list&lt;/code&gt; shows an ARCHIVED column. &lt;code&gt;context search&lt;/code&gt; takes &lt;code&gt;--archived-clients&lt;/code&gt;.&lt;/li&gt;&lt;/ul&gt;</description>
-      <enclosure url="https://github.com/Big-Time-Data/big-timer-releases/releases/download/v0.2.15/BigTimer-0.2.15.zip" sparkle:edSignature="lijARwyldZP95kOVCZXjJ5Hc8hNaSpaZcL+KaPSTrdybyL/TINDkacPxpIQlY5XMgOtSlkwNel+wp4piwZBYAg==" length="14492356" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
