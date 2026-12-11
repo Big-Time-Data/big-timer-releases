@@ -6,14 +6,14 @@
     <description>Big-Timer release feed</description>
     <language>en</language>
     <item>
-      <title>0.2.25</title>
-      <pubDate>Fri, 11 Dec 2026 08:42:21 +0000</pubDate>
+      <title>0.2.26</title>
+      <pubDate>Fri, 11 Dec 2026 08:54:03 +0000</pubDate>
       <sparkle:version>456</sparkle:version>
-      <sparkle:shortVersionString>0.2.25</sparkle:shortVersionString>
+      <sparkle:shortVersionString>0.2.26</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <link>https://github.com/Big-Time-Data/big-timer-releases/releases/tag/v0.2.25</link>
-      <description>&lt;h3&gt;Big-Timer 0.2.25&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;b&gt;Team AI is now the only AI source.&lt;/b&gt; Your personal Anthropic key is removed. Admins edit the AI actions in Settings &amp;gt; AI.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Meeting reviews from the server&lt;/b&gt; now appear in Context &amp;gt; Meetings. Accept or reject each proposal.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Notices can go to more places.&lt;/b&gt; Choose the bell, Mac banner, browser, or Slack DM for each kind in Settings &amp;gt; Notifications.&lt;/li&gt;&lt;li&gt;&lt;b&gt;AI proposals can be applied without review.&lt;/b&gt; Undo them from the meeting review, the activity, or the banner.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Webhooks card in Integrations&lt;/b&gt; shows team and own webhooks, with deliveries from the last &lt;code&gt;24h&lt;/code&gt;.&lt;/li&gt;&lt;/ul&gt;</description>
-      <enclosure url="https://github.com/Big-Time-Data/big-timer-releases/releases/download/v0.2.25/BigTimer-0.2.25.zip" sparkle:edSignature="crWEGauQoKwZbcsQ/xDF0+K/icMEGdD0s5tb38aVJMiijVZ3mVBbLLX3nxjKHLviebDZRrnMHhQ7Hve8+LuQAQ==" length="16235945" type="application/octet-stream" />
+      <link>https://github.com/Big-Time-Data/big-timer-releases/releases/tag/v0.2.26</link>
+      <description>&lt;h3&gt;Big-Timer 0.2.26&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;No changes since v0.2.25&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/Big-Time-Data/big-timer-releases/releases/download/v0.2.26/BigTimer-0.2.26.zip" sparkle:edSignature="FuY1EpZPWCnFD8BCcqf/1OmqEpHhg4WMwnjg6hluwigzNKl6ALR1NMO5ZAbBzWH9CfnBGpcoPhOuw/dqZ7R7CQ==" length="16235942" type="application/octet-stream" />
     </item>
     <item>
       <title>0.2.24</title>
